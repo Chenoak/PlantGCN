@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pkl
+*.pt
+*.npz
+*.h5ad
+*.h5
+.DS_Store
+results/seed_*/
+scNET_output/Models/
+scNET_output/Embedding/
